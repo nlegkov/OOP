@@ -9,7 +9,7 @@ import java.util.Objects;
  */
 public class Semester {
     private int number;
-    private final List<Assessment> assessments;;
+    private final List<Assessment> assessments;
 
     /**
      * Создаёт семестр с независимой копией результатов.

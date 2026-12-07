@@ -4,6 +4,10 @@ plugins {
     id 'jacoco'
 }
 
+jacoco {
+    toolVersion = '0.8.14'
+}
+
 group = 'ru.nsu.legkov'
 version = '1.0-SNAPSHOT'
 
@@ -19,7 +23,7 @@ dependencies {
 }
 
 application {
-    mainClass = 'ru.nsu.legkov.HeapSort'
+    mainClass = 'ru.nsu.legkov.Main'
 }
 
 test {

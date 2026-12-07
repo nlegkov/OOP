@@ -8,9 +8,26 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7d207b14-4460-4feb-9863-f47c6b7e66ca" name="Изменения" comment="task1">
+      <change afterPath="$PROJECT_DIR$/Task_1_7/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task_1_7/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task_1_7/build.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task_1_7/build.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task_1_7/gradle.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task_1_7/gradle/libs.versions.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task_1_7/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task_1_7/gradlew" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task_1_7/gradlew.bat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task_1_7/settings.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task_1_7/src/main/java/ru/nsu/legkov/Assessment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task_1_7/src/main/java/ru/nsu/legkov/AssessmentType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task_1_7/src/main/java/ru/nsu/legkov/Curriculum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task_1_7/src/main/java/ru/nsu/legkov/EducationType.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task_1_7/src/main/java/ru/nsu/legkov/Grade.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task_1_7/src/main/java/ru/nsu/legkov/GradeBook.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task_1_7/src/main/java/ru/nsu/legkov/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Task_1_7/src/main/java/ru/nsu/legkov/Semester.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/OOP.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/OOP.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task_1_1_1/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/Task_1_1_1/build.gradle" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task_1_1_1/src/main/java/ru/nsu/legkov/HeapSort.java" beforeDir="false" afterPath="$PROJECT_DIR$/Task_1_1_1/src/main/java/ru/nsu/legkov/HeapSort.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,6 +37,7 @@
   <component name="CopilotPersistence">
     <persistenceIdMap>
       <entry key="_//wsl.localhost/Ubuntu-24.04/home/nikitay/projects/OOP" value="3JIkBczbyIVPphwpJlHGLrFmAcV" />
+      <entry key="_/home/nlegkov/program/IdeaProjects/OOP" value="3M3usYnVRQtvdT25KAoOZiyKkly" />
     </persistenceIdMap>
   </component>
   <component name="ExternalProjectsData">
@@ -81,6 +99,8 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Application.Find.executor": "Run",
+    "Application.Main.executor": "Run",
     "Downloaded.Files.Path.Enabled": "false",
     "JUnit.HeapSortTest.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
@@ -93,9 +113,9 @@
     "SHELLCHECK.PATH": "C:\\Users\\GG\\AppData\\Roaming\\JetBrains\\IntelliJIdea2026.2\\plugins\\Shell Script\\linux\\amd64\\shellcheck",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "copilot.chat.legacySessionMetadata.migrated": "true",
-    "git-widget-placeholder": "#3 в Task__1__1__1",
+    "git-widget-placeholder": "Task__1__7",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/GG/IdeaProjects/OOP/.github/workflows",
+    "last_opened_file_path": "/home/nlegkov/program/IdeaProjects/OOP/Task_1_7",
     "node.js.detected.package.jshint": "true",
     "node.js.selected.package.jshint": "",
     "nodejs_package_manager_path": "npm",
@@ -110,6 +130,7 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
       <recent name="C:\Users\GG\IdeaProjects\OOP\.github\workflows" />
       <recent name="C:\Users\GG\IdeaProjects\OOP\.github" />
     </key>
@@ -118,13 +139,25 @@
       <recent name="\\wsl.localhost\Ubuntu-24.04\home\nikitay\projects\OOP\Task_1_1_1" />
     </key>
   </component>
-  <component name="SharedIndexes">
-    <attachedChunks>
-      <set>
-        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10315.125" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10315.125" />
-      </set>
-    </attachedChunks>
+  <component name="RunManager">
+    <configuration name="Find" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ru.nsu.legkov.Find" />
+      <module name="OOP" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ru.nsu.legkov.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Find" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Задача по умолчанию">
