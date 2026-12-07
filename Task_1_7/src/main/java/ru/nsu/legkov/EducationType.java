@@ -1,4 +1,9 @@
 package ru.nsu.legkov;
 
-public class EducationType {
+/**
+ * Формы финансирования обучения.
+ */
+public enum EducationType {
+    BUDGET,
+    PAID;
 }
