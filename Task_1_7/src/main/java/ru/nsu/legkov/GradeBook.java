@@ -1,11 +1,10 @@
 package ru.nsu.legkov;
 
-import java.util.Objects;
-
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Objects;
 
 /**
  * Зачётная книжка, хранящая результаты завершённых семестров.
@@ -35,7 +34,8 @@ public class GradeBook {
      *
      * @param semester семестр со всеми выставленными результатами
      * @throws NullPointerException если семестр равен null
-     * @throws IllegalArgumentException если номер нарушает последовательность или результаты не соответствуют плану
+     * @throws IllegalArgumentException если номер нарушает последовательность
+     * или результаты не соответствуют плану
      */
     public void addSemester(Semester semester) {
         Objects.requireNonNull(semester, "semester");
@@ -123,7 +123,8 @@ public class GradeBook {
      * Проверяет возможность получения диплома с отличием по итоговым оценкам.
      * Для каждой пары «дисциплина и вид контроля» учитывается последний результат.
      * Будущие числовые оценки предполагаются отличными; обычные зачёты исключаются из доли пятёрок.
-     * Требуются не менее 75 процентов пятёрок, отсутствие итоговых троек, двоек и несданных зачётов,
+     * Требуются не менее 75 процентов пятёрок, отсутствие итоговых
+     * троек, двоек и несданных зачётов,
      * а также отличная оценка за ВКР или возможность получить её в будущем.
      *
      * @return true, если диплом с отличием возможен
@@ -151,7 +152,8 @@ public class GradeBook {
                 if (assessment.getAssessmentType() == AssessmentType.THESIS_DEFENSE) {
                     vkr = grade.getValue();
                 }
-                subjectGrades.put(new AssessmentKey(subject, assessment.getAssessmentType()), grade);
+                subjectGrades.put(new AssessmentKey(subject, assessment.getAssessmentType()),
+                        grade);
             }
         }
 
@@ -165,7 +167,8 @@ public class GradeBook {
                 }
 
                 if (assessment.getAssessmentType() != AssessmentType.CREDIT) {
-                    subjectGrades.put(new AssessmentKey(subject, assessment.getAssessmentType()), null);
+                    subjectGrades.put(new AssessmentKey(subject, assessment.getAssessmentType()),
+                            null);
                 }
             }
         }

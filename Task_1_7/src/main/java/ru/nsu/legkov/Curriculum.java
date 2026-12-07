@@ -1,9 +1,7 @@
 package ru.nsu.legkov;
 
-import java.util.Objects;
-
-import java.util.Collections;
 import java.util.List;
+import java.util.Objects;
 
 /**
  * Учебный план с распределением контролей по семестрам.
