@@ -5,12 +5,11 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import java.util.ArrayList;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
-/** Проверяет обычные вхождения и переходы по префиксной функции алгоритма КМП. */
+/** Проверяет обычные, пересекающиеся и неполные вхождения. */
 class FindTest {
     @TempDir
     Path directory;
@@ -18,10 +17,8 @@ class FindTest {
     private void check(String text, String pattern, List<Long> expected) throws IOException {
         Path file = directory.resolve("input.txt");
         Files.writeString(file, text);
-        assertEquals(expected, Find.find(file.toString(), pattern));
-        List<Long> streamed = new ArrayList<>();
-        Find.find(file.toString(), pattern, streamed::add);
-        assertEquals(expected, streamed);
+        assertEquals(expected, Find.find(file.toString(), pattern),
+                () -> "Текст: " + text + "; подстрока: " + pattern);
     }
 
     @Test
@@ -35,7 +32,7 @@ class FindTest {
     }
 
     @Test
-    void fallsBackAfterPartialMatch() throws IOException {
+    void findsMatchAfterPartialMismatch() throws IOException {
         check("ababababac", "ababac", List.of(4L));
     }
 

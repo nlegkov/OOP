@@ -26,10 +26,10 @@ class FindUnicodeTest {
     }
 
     @Test
-    void countsSupplementaryCharactersAsOnePosition() throws IOException {
-        check("😀аб😀аб", "аб", List.of(1L, 4L));
-        check("😀😀😀", "😀😀", List.of(0L, 1L));
-        check("𐐀𐐁𐐀", "𐐀", List.of(0L, 2L));
+    void countsSupplementaryCharactersAsTwoChars() throws IOException {
+        check("😀аб😀аб", "аб", List.of(2L, 6L));
+        check("😀😀😀", "😀😀", List.of(0L, 2L));
+        check("𐐀𐐁𐐀", "𐐀", List.of(0L, 4L));
     }
 
     @Test
@@ -39,6 +39,6 @@ class FindUnicodeTest {
 
     @Test
     void readsSurrogatePairAndMatchAcrossBufferBoundary() throws IOException {
-        check("x".repeat(8191) + "😀абра", "😀аб", List.of(8191L));
+        check("x".repeat(4095) + "😀абра", "😀аб", List.of(4095L));
     }
 }

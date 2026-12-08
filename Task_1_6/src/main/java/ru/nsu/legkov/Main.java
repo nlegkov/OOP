@@ -8,7 +8,7 @@ public final class Main {
     }
 
     /**
-     * Выводит позиции по мере обнаружения вхождений без сохранения списка результатов.
+     * Выводит список позиций найденных вхождений.
      *
      * @param args путь к файлу и непустая искомая подстрока
      * @throws IOException при ошибке чтения или декодирования UTF-8
@@ -16,21 +16,12 @@ public final class Main {
      */
     public static void main(String[] args) throws IOException {
         if (args.length != 2 || args[1].isEmpty()) {
-            throw new IllegalArgumentException("Укажи файл и непустую подстроку");
+            throw new IllegalArgumentException("Нужно указать файл и непустую подстроку");
         }
 
         String fileName = args[0];
         String substring = args[1];
 
-        System.out.print("[");
-        boolean[] first = {true};
-        Find.find(fileName, substring, position -> {
-            if (!first[0]) {
-                System.out.print(", ");
-            }
-            System.out.print(position);
-            first[0] = false;
-        });
-        System.out.println("]");
+        System.out.println(Find.find(fileName, substring));
     }
 }

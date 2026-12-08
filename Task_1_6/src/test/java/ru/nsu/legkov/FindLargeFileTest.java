@@ -6,16 +6,18 @@ import java.io.BufferedWriter;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.List;
+import java.util.ArrayList;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
-/** Генерирует большой файл во время теста и обрабатывает вхождения по мере обнаружения. */
+/** Проверяет поиск в файле, сгенерированном во время теста. */
 class FindLargeFileTest {
     @TempDir
     Path directory;
 
     @Test
-    void streamsGeneratedFile() throws IOException {
+    void findsMatchesInGeneratedFile() throws IOException {
         Path file = directory.resolve("large.txt");
         int repetitions = 100_000;
         String block = "x".repeat(255) + "😀аб";
@@ -24,11 +26,10 @@ class FindLargeFileTest {
                 writer.write(block);
             }
         }
-        long[] count = {0};
-        Find.find(file.toString(), "😀аб", position -> {
-            assertEquals(count[0] * 258 + 255, position);
-            count[0]++;
-        });
-        assertEquals(repetitions, count[0]);
+        List<Long> expected = new ArrayList<>();
+        for (int i = 0; i < repetitions; i++) {
+            expected.add((long) i * block.length() + 255);
+        }
+        assertEquals(expected, Find.find(file.toString(), "😀аб"));
     }
 }

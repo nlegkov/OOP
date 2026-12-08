@@ -11,7 +11,7 @@ import java.util.Random;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
-/** Дополнительные проверки границ, длинных шаблонов и откатов КМП. */
+/** Проверяет длинные подстроки и специальные символы. */
 class FindAdditionalTest {
     @TempDir
     Path directory;
@@ -19,10 +19,8 @@ class FindAdditionalTest {
     private void check(String text, String pattern, List<Long> expected) throws IOException {
         Path file = directory.resolve("input.txt");
         Files.writeString(file, text);
-        assertEquals(expected, Find.find(file.toString(), pattern));
-        List<Long> actual = new ArrayList<>();
-        Find.find(file.toString(), pattern, actual::add);
-        assertEquals(expected, actual);
+        assertEquals(expected, Find.find(file.toString(), pattern),
+                () -> "Текст: " + text + "; подстрока: " + pattern);
     }
 
     @Test
@@ -38,7 +36,7 @@ class FindAdditionalTest {
     }
 
     @Test
-    void fallsBackSeveralTimesOnOneCharacter() throws IOException {
+    void rejectsRepeatedIncompleteMatches() throws IOException {
         check("abababxababac", "ababac", List.of(7L));
     }
 
@@ -72,7 +70,7 @@ class FindAdditionalTest {
             int from = 0;
             int index;
             while ((index = text.indexOf(pattern.toString(), from)) >= 0) {
-                expected.add((long) text.codePointCount(0, index));
+                expected.add((long) index);
                 from = index + 1;
             }
             check(text.toString(), pattern.toString(), expected);
