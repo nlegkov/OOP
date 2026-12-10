@@ -4,41 +4,22 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="16a0b37d-8514-4a41-b42f-877e11424524" name="Changes" comment="первый коммит, и сразу конец">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+    <list default="true" id="ce18832b-5e67-45f1-92bc-624a08ab5796" name="Changes" comment="1">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task_1_5/src/main/java/ru/nsu/legkov/HashTable.java" beforeDir="false" afterPath="$PROJECT_DIR$/Task_1_5/src/main/java/ru/nsu/legkov/HashTable.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task_1_5/src/main/java/ru/nsu/legkov/Node.java" beforeDir="false" afterPath="$PROJECT_DIR$/Task_1_5/src/main/java/ru/nsu/legkov/Node.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task_1_5/src/test/java/ru/nsu/legkov/HashTableBasicTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/Task_1_5/src/test/java/ru/nsu/legkov/HashTableBasicTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task_1_5/src/test/java/ru/nsu/legkov/HashTableCollisionTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/Task_1_5/src/test/java/ru/nsu/legkov/HashTableCollisionTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task_1_5/src/test/java/ru/nsu/legkov/HashTableEqualityTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/Task_1_5/src/test/java/ru/nsu/legkov/HashTableEqualityTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task_1_5/src/test/java/ru/nsu/legkov/HashTableIteratorTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/Task_1_5/src/test/java/ru/nsu/legkov/HashTableIteratorTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Task_1_5/src/test/java/ru/nsu/legkov/HashTableResizeTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/Task_1_5/src/test/java/ru/nsu/legkov/HashTableResizeTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="CopilotPersistence">
-    <persistenceIdMap>
-      <entry key="_/home/nlegkov/program/IdeaProjects/OOP" value="3L896v2T8LquUhAFhX2xpU8Tvdc" />
-    </persistenceIdMap>
-  </component>
-  <component name="FileTemplateManagerImpl">
-    <option name="RECENT_TEMPLATES">
-      <list>
-        <option value="Class" />
-      </list>
-    </option>
-  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="ProjectColorInfo">{
-  &quot;associatedIndex&quot;: 2
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 0
 }</component>
-  <component name="ProjectId" id="3L95l7xjqjZhO1hTi9N9TPshirT" />
+  <component name="ProjectId" id="3KtTgyJzBzdCt8ypDMjOs5dWemk" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
   </component>
@@ -46,55 +27,53 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Main.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "copilot.chat.legacySessionMetadata.migrated": "true",
-    "git-widget-placeholder": "Task__1__5",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/nlegkov/program/IdeaProjects/OOP/Task_1_5/src/test/java/ru/nsu/legkov"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Task__1__4&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/nlegkov/program/IdeaProjects/OOP/Task_1_4&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
-      <recent name="$PROJECT_DIR$/Task_1_5/src/test/java/ru/nsu/legkov" />
-      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/Task_1_4" />
+      <recent name="$PROJECT_DIR$/Task_1_4/src/main" />
+      <recent name="$PROJECT_DIR$/Task_1_2/app/src/test/java/ru/nsu/legkov" />
     </key>
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="16a0b37d-8514-4a41-b42f-877e11424524" name="Changes" comment="" />
-      <created>1792853591755</created>
+      <changelist id="ce18832b-5e67-45f1-92bc-624a08ab5796" name="Changes" comment="" />
+      <created>1792375981226</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1792853591755</updated>
+      <updated>1792375981226</updated>
     </task>
-    <task id="LOCAL-00001" summary="первый коммит, и сразу конец">
+    <task id="LOCAL-00001" summary="1">
       <option name="closed" value="true" />
-      <created>1792863294091</created>
+      <created>1792497674774</created>
       <option name="number" value="00001" />
       <option name="presentableId" value="LOCAL-00001" />
       <option name="project" value="LOCAL" />
-      <updated>1792863294091</updated>
+      <updated>1792497674774</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="1">
+      <option name="closed" value="true" />
+      <created>1792497841989</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1792497841989</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
-  <component name="Vcs.Log.Tabs.Properties">
-    <option name="TAB_STATES">
-      <map>
-        <entry key="MAIN">
-          <value>
-            <State />
-          </value>
-        </entry>
-      </map>
-    </option>
-  </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="первый коммит, и сразу конец" />
-    <option name="LAST_COMMIT_MESSAGE" value="первый коммит, и сразу конец" />
+    <MESSAGE value="1" />
+    <option name="LAST_COMMIT_MESSAGE" value="1" />
   </component>
 </project>
