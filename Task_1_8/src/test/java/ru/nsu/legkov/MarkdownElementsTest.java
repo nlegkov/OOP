@@ -55,7 +55,8 @@ class MarkdownElementsTest {
 
     @Test
     void linksAndImagesUseDifferentSyntax() {
-        assertEquals("[Сайт](https://example.com)", new Link("Сайт", "https://example.com").toString());
+        assertEquals("[Сайт](https://example.com)",
+                new Link("Сайт", "https://example.com").toString());
         assertEquals("![Кот](cat.png)", new Image("Кот", "cat.png").toString());
     }
 

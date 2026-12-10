@@ -2,10 +2,16 @@ package ru.nsu.legkov.elements;
 
 import java.util.Objects;
 
+/**
+ * Пункт списка с флажком выполнения.
+ */
 public class Task extends Element {
     private final String content;
     private final boolean isCompleted;
 
+    /**
+     * Создаёт задачу с заданным состоянием.
+     */
     public Task(String content, boolean isCompleted) {
         this.content = Objects.requireNonNull(content);
         this.isCompleted = isCompleted;

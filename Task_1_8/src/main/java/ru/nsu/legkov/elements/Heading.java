@@ -2,10 +2,16 @@ package ru.nsu.legkov.elements;
 
 import java.util.Objects;
 
+/**
+ * Заголовок Markdown с уровнем от одного до шести.
+ */
 public class Heading extends Element {
     private final int level;
     private final Element content;
 
+    /**
+     * Создаёт заголовок заданного уровня.
+     */
     public Heading(int level, Element content) {
         this.level = level;
         if (level < 1 || level > 6) {
@@ -21,8 +27,12 @@ public class Heading extends Element {
 
     @Override
     public boolean equals(Object other) {
-        if (this == other) return true;
-        if (other == null || getClass() != other.getClass()) return false;
+        if (this == other) {
+            return true;
+        }
+        if (other == null || getClass() != other.getClass()) {
+            return false;
+        }
         Heading heading = (Heading) other;
         return level == heading.level && content.equals(heading.content);
     }

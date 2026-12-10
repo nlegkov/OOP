@@ -2,6 +2,9 @@ package ru.nsu.legkov.elements;
 
 import java.util.Objects;
 
+/**
+ * Цитата Markdown, которая может занимать несколько строк.
+ */
 public class Quote extends Element {
     private final Element content;
 
@@ -16,8 +19,12 @@ public class Quote extends Element {
 
     @Override
     public boolean equals(Object other) {
-        if (this == other) return true;
-        if (other == null || getClass() != other.getClass()) return false;
+        if (this == other) {
+            return true;
+        }
+        if (other == null || getClass() != other.getClass()) {
+            return false;
+        }
         Quote quote = (Quote) other;
         return content.equals(quote.content);
     }

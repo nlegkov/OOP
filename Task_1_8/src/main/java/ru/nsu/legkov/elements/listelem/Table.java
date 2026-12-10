@@ -1,14 +1,15 @@
-package ru.nsu.legkov.elements.listElem;
-
-import ru.nsu.legkov.elements.Element;
-import ru.nsu.legkov.elements.Task;
-import ru.nsu.legkov.elements.Text;
-import ru.nsu.legkov.elements.enam.Alignment;
+package ru.nsu.legkov.elements.listelem;
 
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
+import ru.nsu.legkov.elements.Element;
+import ru.nsu.legkov.elements.Text;
+import ru.nsu.legkov.elements.enam.Alignment;
 
+/**
+ * Таблица Markdown со строкой заголовков.
+ */
 public class Table extends Element {
     public static final Alignment ALIGN_LEFT = Alignment.LEFT;
     public static final Alignment ALIGN_CENTER = Alignment.CENTER;
@@ -25,11 +26,17 @@ public class Table extends Element {
                 .toList();
     }
 
+    /**
+     * Собирает таблицу по шагам.
+     */
     public static class Builder {
         private Alignment[] alignments = new Alignment[0];
         private int rowLimit = -1;
         private final List<List<Element>> tableRows = new ArrayList<>();
 
+        /**
+         * Задаёт выравнивание столбцов по порядку.
+         */
         public Builder withAlignments(Alignment... alignments) {
             Objects.requireNonNull(alignments, "alignments");
 
@@ -41,6 +48,9 @@ public class Table extends Element {
             return this;
         }
 
+        /**
+         * Задаёт предел числа строк с учётом заголовка.
+         */
         public Builder withRowLimit(int rowLimit) {
             if (rowLimit <= 0) {
                 throw new IllegalArgumentException("Row limit must be positive");
@@ -49,6 +59,9 @@ public class Table extends Element {
             return this;
         }
 
+        /**
+         * Добавляет строку из переданных ячеек.
+         */
         public Builder addRow(Object... cells) {
             Objects.requireNonNull(cells, "cells");
 
@@ -83,6 +96,9 @@ public class Table extends Element {
             return this;
         }
 
+        /**
+         * Создаёт таблицу из накопленных строк.
+         */
         public Table build() {
             if (tableRows.isEmpty()) {
                 throw new IllegalStateException("Table must have at least one row");
@@ -136,8 +152,8 @@ public class Table extends Element {
                 case CENTER -> sb.append(" :---: |");
                 case RIGHT -> sb.append(" ---: |");
                 default ->
-                        throw new IllegalStateException("Unexpected value: " +
-                                (alignments.length > i ? alignments[i] : ALIGN_LEFT));
+                        throw new IllegalStateException("Unexpected value: "
+                                + (alignments.length > i ? alignments[i] : ALIGN_LEFT));
             }
         }
         for (int r = 1; r < tableRows.size(); r++) {
@@ -151,11 +167,15 @@ public class Table extends Element {
 
     @Override
     public boolean equals(Object other) {
-        if (this == other) return true;
-        if (other == null || getClass() != other.getClass()) return false;
+        if (this == other) {
+            return true;
+        }
+        if (other == null || getClass() != other.getClass()) {
+            return false;
+        }
         Table table = (Table) other;
-        return java.util.Arrays.equals(alignments, table.alignments) &&
-                tableRows.equals(table.tableRows);
+        return java.util.Arrays.equals(alignments, table.alignments)
+                && tableRows.equals(table.tableRows);
     }
 
     @Override

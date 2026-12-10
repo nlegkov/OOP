@@ -2,6 +2,9 @@ package ru.nsu.legkov;
 
 import ru.nsu.legkov.elements.Element;
 
+/**
+ * Документ, объединяющий блоки Markdown.
+ */
 public class Document {
     private StringBuilder content;
 
@@ -9,6 +12,9 @@ public class Document {
         this.content = new StringBuilder();
     }
 
+    /**
+     * Добавляет непустой блок Markdown в документ.
+     */
     public void addElement(Element element) {
         String markdown = element.toString();
 

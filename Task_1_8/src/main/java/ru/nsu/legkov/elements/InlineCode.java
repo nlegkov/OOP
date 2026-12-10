@@ -1,5 +1,8 @@
 package ru.nsu.legkov.elements;
 
+/**
+ * Фрагмент кода внутри строки.
+ */
 public class InlineCode extends Text {
     public InlineCode(String content) {
         super(content);

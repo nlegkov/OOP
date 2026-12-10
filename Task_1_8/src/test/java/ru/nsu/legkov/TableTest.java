@@ -6,7 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 
 import org.junit.jupiter.api.Test;
 import ru.nsu.legkov.elements.Text;
-import ru.nsu.legkov.elements.listElem.Table;
+import ru.nsu.legkov.elements.listelem.Table;
 
 class TableTest {
 
@@ -61,7 +61,8 @@ class TableTest {
     void builderChangesDoNotAffectBuiltTable() {
         var builder = new Table.Builder().withAlignments(Table.ALIGN_RIGHT).addRow("x");
         var table = builder.build();
-        var equalTable = new Table.Builder().withAlignments(Table.ALIGN_RIGHT).addRow("x").build();
+        final var equalTable = new Table.Builder()
+                .withAlignments(Table.ALIGN_RIGHT).addRow("x").build();
 
         builder.withAlignments(Table.ALIGN_LEFT);
         assertNotEquals(table, builder.build());

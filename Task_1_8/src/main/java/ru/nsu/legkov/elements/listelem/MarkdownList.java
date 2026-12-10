@@ -1,12 +1,14 @@
-package ru.nsu.legkov.elements.listElem;
-
-import ru.nsu.legkov.elements.Element;
-import ru.nsu.legkov.elements.Task;
+package ru.nsu.legkov.elements.listelem;
 
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
+import ru.nsu.legkov.elements.Element;
+import ru.nsu.legkov.elements.Task;
 
+/**
+ * Маркированный или нумерованный список Markdown.
+ */
 public class MarkdownList extends Element {
     private final List<Element> content;
     private final boolean isNumbering;
@@ -42,8 +44,12 @@ public class MarkdownList extends Element {
 
     @Override
     public boolean equals(Object other) {
-        if (this == other) return true;
-        if (other == null || getClass() != other.getClass()) return false;
+        if (this == other) {
+            return true;
+        }
+        if (other == null || getClass() != other.getClass()) {
+            return false;
+        }
         MarkdownList markdownList = (MarkdownList) other;
         return content.equals(markdownList.content) && isNumbering == markdownList.isNumbering;
     }
@@ -53,20 +59,32 @@ public class MarkdownList extends Element {
         return Objects.hash(content, isNumbering);
     }
 
+    /**
+     * Собирает список по шагам.
+     */
     public static class Builder {
         private List<Element> content = new ArrayList<>();
         private boolean isNumbering = false;
 
+        /**
+         * Добавляет элемент в конец списка.
+         */
         public Builder addItem(Element content) {
             this.content.add(Objects.requireNonNull(content));
             return this;
         }
 
+        /**
+         * Включает или отключает нумерацию пунктов.
+         */
         public Builder withNumbering(boolean isNumbering) {
             this.isNumbering = isNumbering;
             return this;
         }
 
+        /**
+         * Создаёт список из накопленных пунктов.
+         */
         public MarkdownList build() {
             return new MarkdownList(this);
         }

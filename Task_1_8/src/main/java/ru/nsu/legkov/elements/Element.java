@@ -1,5 +1,8 @@
 package ru.nsu.legkov.elements;
 
+/**
+ * Базовый тип элементов Markdown.
+ */
 public abstract class Element {
 
     @Override

@@ -2,15 +2,24 @@ package ru.nsu.legkov.elements;
 
 import java.util.Objects;
 
+/**
+ * Блок кода с необязательным указанием языка.
+ */
 public class CodeBlock extends Element {
     private final String content;
     private final String language;
 
+    /**
+     * Создаёт блок кода.
+     */
     public CodeBlock(String content, String language) {
         this.content = Objects.requireNonNull(content, "content");
         this.language = language;
     }
 
+    /**
+     * Создаёт блок кода.
+     */
     public CodeBlock(String content) {
         this(content, null);
     }
@@ -33,13 +42,18 @@ public class CodeBlock extends Element {
 
         String fence = "`".repeat(Math.max(maxK + 1, 3));
 
-        return fence + (language == null ? "" : language) + "\n" + content.toString() + "\n" + fence;
+        return fence + (language == null ? "" : language)
+                + "\n" + content + "\n" + fence;
     }
 
     @Override
     public boolean equals(Object other) {
-        if (this == other) return true;
-        if (other == null || getClass() != other.getClass()) return false;
+        if (this == other) {
+            return true;
+        }
+        if (other == null || getClass() != other.getClass()) {
+            return false;
+        }
         CodeBlock codeBlock = (CodeBlock) other;
         return content.equals(codeBlock.content)
                 && Objects.equals(language, codeBlock.language);

@@ -1,5 +1,8 @@
 package ru.nsu.legkov.elements.enam;
 
+/**
+ * Выравнивание столбца таблицы Markdown.
+ */
 public enum Alignment {
     LEFT(":---"),
     CENTER(":---:"),

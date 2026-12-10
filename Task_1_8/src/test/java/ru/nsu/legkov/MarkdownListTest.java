@@ -7,7 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import org.junit.jupiter.api.Test;
 import ru.nsu.legkov.elements.Task;
 import ru.nsu.legkov.elements.Text;
-import ru.nsu.legkov.elements.listElem.MarkdownList;
+import ru.nsu.legkov.elements.listelem.MarkdownList;
 
 class MarkdownListTest {
 
@@ -36,7 +36,7 @@ class MarkdownListTest {
     void builderChangesDoNotAffectBuiltList() {
         var builder = new MarkdownList.Builder().addItem(new Text("x"));
         var list = builder.build();
-        var equalList = new MarkdownList.Builder().addItem(new Text("x")).build();
+        final var equalList = new MarkdownList.Builder().addItem(new Text("x")).build();
 
         assertNotEquals(list, builder.withNumbering(true).build());
         builder.addItem(new Text("y"));

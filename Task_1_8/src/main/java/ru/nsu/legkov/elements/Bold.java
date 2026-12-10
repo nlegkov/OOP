@@ -1,6 +1,9 @@
 package ru.nsu.legkov.elements;
 
-public class Bold extends Text{
+/**
+ * Жирный текст.
+ */
+public class Bold extends Text {
     public Bold(String content) {
         super(content);
     }
