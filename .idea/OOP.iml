@@ -7,6 +7,8 @@
       <sourceFolder url="file://$MODULE_DIR$/Task_1_1_1/src/test/java" isTestSource="true" />
       <sourceFolder url="file://$MODULE_DIR$/Task_1_4/src/main/java" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Task_1_4/src/test/java" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/Task_1_5/src/main/java" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Task_1_5/src/test/java" isTestSource="true" />
       <excludeFolder url="file://$MODULE_DIR$/Task_1_1_1/doc" />
       <excludeFolder url="file://$MODULE_DIR$/Task_1_1_1/out" />
     </content>
