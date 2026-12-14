@@ -78,12 +78,10 @@ public final class Find {
                     }
 
                     if (buffer[i] == substring.charAt(0)) {
-                        Pair pair = new Pair(position, 1);
-
                         if (substring.length() == 1) {
-                            positions.add(pair.first);
+                            positions.add(position);
                         } else {
-                            substringPositions.add(pair);
+                            substringPositions.add(new Pair(position, 1));
                         }
                     }
 
